@@ -8,8 +8,8 @@ github.com/DATA-DOG/go-sqlmock v1.5.2 h1:OcvFkGmslmlZibjAjaHm3L//6LiuBgolP7Oputl
 github.com/DATA-DOG/go-sqlmock v1.5.2/go.mod h1:88MAG/4G7SMwSE3CeA0ZKzrT5CiOU3OJ+JlNzwDqpNU=
 github.com/Microsoft/go-winio v0.6.4 h1:kJF2pamtYCWXf0xAT8sAkwKC0pMl2HYBrRPHAqyUc+g=
 github.com/Microsoft/go-winio v0.6.4/go.mod h1:1xl5JXG4ze/m74GH6Dc4Mwxfc3VL5siRVQjIAlHH07U=
-github.com/arsham/retry/v3 v3.0.1 h1:F/il7dEF/7MkWT3eZkhDBFJRPzbIoe99b9/3XOPGTUc=
-github.com/arsham/retry/v3 v3.0.1/go.mod h1:gfU5t7ZVLybHD6kjqnbGKnDW3ROT++RbKSTaNlV2vig=
+github.com/arsham/retry/v3 v3.1.0 h1:SDMLyBqmA1tRjNnYIEBoMzUxritPV6T0jEfMkX5KAIQ=
+github.com/arsham/retry/v3 v3.1.0/go.mod h1:t4GVU08VoB2mWequMIyFzu1jmVKm92tjzbeY3y3GiJA=
 github.com/cenkalti/backoff/v4 v4.3.0 h1:MyRJ/UdXutAwSAT+s3wNd7MfTIcy71VQueUuFK343L8=
 github.com/cenkalti/backoff/v4 v4.3.0/go.mod h1:Y3VNntkOUPxTVeUxJ/G5vcM//AlwfmyYozVcomhLiZE=
 github.com/cespare/xxhash/v2 v2.3.0 h1:UL815xU9SqsFlibzuggzjXhog7bL6oX9BbNZnL2UFvs=

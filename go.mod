@@ -6,7 +6,7 @@ toolchain go1.26.2
 
 require (
 	github.com/DATA-DOG/go-sqlmock v1.5.2
-	github.com/arsham/retry/v3 v3.0.1
+	github.com/arsham/retry/v3 v3.1.0
 	github.com/jackc/pgx/v5 v5.13.0
 	github.com/moby/moby/api v1.57.1
 	github.com/sclevine/spec v1.4.0
